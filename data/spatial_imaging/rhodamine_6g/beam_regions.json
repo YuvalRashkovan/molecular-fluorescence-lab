@@ -1,0 +1,82 @@
+{
+  "R6G1.heic": {
+    "x0": 1186,
+    "x1": 2849,
+    "y0": 2274,
+    "y1": 2581,
+    "calibration_x0": 967,
+    "calibration_x1": 3068
+  },
+  "R6G2.heic": {
+    "x0": 1176,
+    "x1": 2840,
+    "y0": 2225,
+    "y1": 2534,
+    "calibration_x0": 957,
+    "calibration_x1": 3059
+  },
+  "R6G3.heic": {
+    "x0": 1197,
+    "x1": 2884,
+    "y0": 2199,
+    "y1": 2505,
+    "calibration_x0": 975,
+    "calibration_x1": 3106
+  },
+  "R6G4.heic": {
+    "x0": 1222,
+    "x1": 2903,
+    "y0": 2203,
+    "y1": 2506,
+    "calibration_x0": 1001,
+    "calibration_x1": 3124
+  },
+  "R6G5.heic": {
+    "x0": 1133,
+    "x1": 2800,
+    "y0": 2224,
+    "y1": 2508,
+    "calibration_x0": 914,
+    "calibration_x1": 3019
+  },
+  "R6G6.heic": {
+    "x0": 1197,
+    "x1": 2812,
+    "y0": 2203,
+    "y1": 2549,
+    "calibration_x0": 985,
+    "calibration_x1": 3024
+  },
+  "R6G7.heic": {
+    "x0": 1168,
+    "x1": 2799,
+    "y0": 2169,
+    "y1": 2473,
+    "calibration_x0": 953,
+    "calibration_x1": 3014
+  },
+  "R6G8.heic": {
+    "x0": 1161,
+    "x1": 2820,
+    "y0": 2114,
+    "y1": 2424,
+    "calibration_x0": 943,
+    "calibration_x1": 3038
+  },
+  "R6G9.heic": {
+    "x0": 1165,
+    "x1": 2823,
+    "y0": 2112,
+    "y1": 2398,
+    "calibration_x0": 947,
+    "calibration_x1": 3041
+  },
+  "R6G10.heic": {
+    "x0": 1153,
+    "x1": 2794,
+    "y0": 2100,
+    "y1": 2363,
+    "calibration_x0": 937,
+    "calibration_x1": 3010
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "RB1.heic": {
+    "x0": 1058,
+    "x1": 2757,
+    "y0": 1870,
+    "y1": 2194,
+    "calibration_x0": 834,
+    "calibration_x1": 2981
+  },
+  "RB2.heic": {
+    "x0": 1079,
+    "x1": 2821,
+    "y0": 1732,
+    "y1": 2083,
+    "calibration_x0": 850,
+    "calibration_x1": 3050
+  },
+  "RB3.heic": {
+    "x0": 1072,
+    "x1": 2818,
+    "y0": 1666,
+    "y1": 2028,
+    "calibration_x0": 843,
+    "calibration_x1": 3047
+  },
+  "RB4.heic": {
+    "x0": 1066,
+    "x1": 2832,
+    "y0": 1597,
+    "y1": 1949,
+    "calibration_x0": 834,
+    "calibration_x1": 3064
+  },
+  "RB5.heic": {
+    "x0": 1065,
+    "x1": 2836,
+    "y0": 1628,
+    "y1": 1945,
+    "calibration_x0": 832,
+    "calibration_x1": 3069
+  },
+  "RB6.heic": {
+    "x0": 1079,
+    "x1": 2856,
+    "y0": 1607,
+    "y1": 1907,
+    "calibration_x0": 845,
+    "calibration_x1": 3090
+  },
+  "RB7.heic": {
+    "x0": 1102,
+    "x1": 2857,
+    "y0": 1592,
+    "y1": 1875,
+    "calibration_x0": 871,
+    "calibration_x1": 3088
+  },
+  "RB8.heic": {
+    "x0": 1132,
+    "x1": 2914,
+    "y0": 1613,
+    "y1": 1901,
+    "calibration_x0": 898,
+    "calibration_x1": 3148
+  },
+  "RB9.heic": {
+    "x0": 1097,
+    "x1": 2904,
+    "y0": 1643,
+    "y1": 1923,
+    "calibration_x0": 859,
+    "calibration_x1": 3142
+  },
+  "RB10.heic": {
+    "x0": 1174,
+    "x1": 2898,
+    "y0": 1931,
+    "y1": 2191,
+    "calibration_x0": 947,
+    "calibration_x1": 3125
+  }
+}
