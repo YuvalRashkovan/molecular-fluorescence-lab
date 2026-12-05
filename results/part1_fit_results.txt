@@ -18,8 +18,3 @@ Fraction of emitted light not reabsorbed over 0.6 cm (secondary inner filter):
   Fluorescein   25 uM: 0.69, 50 uM: 0.60, 100 uM: 0.52
   Rhodamine 6G  25 uM: 0.73, 50 uM: 0.65, 100 uM: 0.57
   Rhodamine B   25 uM: 0.90, 50 uM: 0.86, 100 uM: 0.83
-
-Fluorescein, primary inner-filter model (Eq. 6), eps = 14762 1/(M cm) (literature):
-  K = 1.234 +- 0.045 a.u. nm/uM, B = -0.270 +- 0.132 a.u. nm
-  x1 = 0.33 +- 0.04 cm, x2 = 1.16 +- 0.12 cm, RMSE = 0.195
-  maximum at 45 uM, predicted S(100 uM) = 13.19, measured 13.21, repeat 11.46

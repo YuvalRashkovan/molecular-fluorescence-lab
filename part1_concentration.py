@@ -10,9 +10,7 @@ For every dye and concentration the script
 It then fits
   - a straight line S = B + m*c in the dilute regime          (Eq. 9 in the paper)
   - the saturation model S = B + A*(1 - exp(-k*c))            (Eq. 10)
-  - for fluorescein, the primary inner-filter model           (Eq. 6)
-    S = B + K * (exp(-a*c*x1) - exp(-a*c*x2)) / (a*(x2 - x1)),  a = ln(10)*eps
-    with eps taken from the literature at the nominal LED wavelength (455 nm).
+    (for fluorescein up to 50 uM, because it cannot follow the decrease at 100 uM).
 
 Only measurements from the same day (17.11) are used for the fits. The 100 uM
 fluorescein repeat (24.11) is shown in the figure as a reproducibility check.
@@ -116,14 +114,6 @@ def saturation(c, B, A, k):
     return B + A * (1 - np.exp(-k * c))
 
 
-def inner_filter(c, B, K, x1, x2, eps):
-    """Primary inner filter, Eq. 6. c in uM, x1 and x2 in cm, eps in 1/(M cm).
-    Normalised so that K is the slope at low concentration."""
-    a = np.log(10) * eps * 1e-6          # 1/(uM cm)
-    absorbed = np.exp(-a * c * x1) - np.exp(-a * c * x2)
-    return B + K * absorbed / (a * (x2 - x1))
-
-
 def fit(model, c, S, p0, **kwargs):
     params, cov = curve_fit(model, c, S, p0=p0, maxfev=20000, **kwargs)
     errors = np.sqrt(np.diag(cov))
@@ -225,30 +215,14 @@ def main():
         values = ", ".join(f"{c:g} uM: {reabsorption_factor(dye, wl, shape, c):.2f}" for c in (25, 50, 100))
         report.append(f"  {name:13s} {values}")
 
-    # fluorescein: primary inner-filter model
-    eps_fl = literature_eps_at_led("fluorescein")
-    c, S = signals["fluorescein"]
-    model = lambda c, B, K, x1, x2: inner_filter(c, B, K, x1, x2, eps_fl)
-    params, errors, rmse = fit(model, c, S, p0=[0, 1, 0.3, 1.0],
-                               bounds=([-5, 0, 0, 0], [5, 10, CUVETTE_LENGTH, CUVETTE_LENGTH]))
-    B, K, x1, x2 = params
-    dB, dK, dx1, dx2 = errors
-    grid = np.logspace(-1, 2, 2000)
-    c_peak = grid[np.argmax(model(grid, *params))]
-    report.append(f"\nFluorescein, primary inner-filter model (Eq. 6), eps = {eps_fl:.0f} 1/(M cm) (literature):")
-    report.append(f"  K = {K:.3f} +- {dK:.3f} a.u. nm/uM, B = {B:.3f} +- {dB:.3f} a.u. nm")
-    report.append(f"  x1 = {x1:.2f} +- {dx1:.2f} cm, x2 = {x2:.2f} +- {dx2:.2f} cm, RMSE = {rmse:.3f}")
-    report.append(f"  maximum at {c_peak:.0f} uM, predicted S(100 uM) = {model(100, *params):.2f}, "
-                  f"measured {S[c == 100][0]:.2f}, repeat {repeat_signal:.2f}")
-
     text = "\n".join(report)
     (RESULTS_DIR / "part1_fit_results.txt").write_text(text + "\n")
     print(text)
 
-    make_figure(signals, repeat_signal, saturation_fits, model, params)
+    make_figure(signals, repeat_signal, saturation_fits)
 
 
-def make_figure(signals, repeat_signal, saturation_fits, fluorescein_model, fluorescein_params):
+def make_figure(signals, repeat_signal, saturation_fits):
     fig, axes = plt.subplots(2, 3, figsize=(11.3, 5.6), sharex=True,
                              gridspec_kw={"height_ratios": [3, 1.3]})
     grid = np.logspace(-1.05, 2.02, 400)
@@ -258,15 +232,14 @@ def make_figure(signals, repeat_signal, saturation_fits, fluorescein_model, fluo
         c, S = signals[dye]
 
         if dye == "fluorescein":
-            curve = lambda x: fluorescein_model(x, *fluorescein_params)
-            top.plot(grid, saturation(grid, *saturation_fits[(dye, 50)]), color="#7a818a",
-                     lw=1.4, ls="--", label="Saturation fit, 0.1-50 µM")
-            top.plot(grid, curve(grid), color="#232a35", lw=1.65, label="Inner-filter model")
+            params = saturation_fits[(dye, 50)]
+            curve = lambda x: saturation(x, *params)
+            top.plot(grid, curve(grid), color="#232a35", lw=1.65, label="Saturation fit, 0.1-50 µM")
             top.plot(c[c < 100], S[c < 100], "o", color=color, ms=5, label="Measurements", zorder=3)
             top.plot(100, S[c == 100], "D", color="#bb3329", ms=5.5, label="100 µM", zorder=3)
             top.plot(100, repeat_signal, "D", mfc="white", mec="#bb3329", ms=5.5,
                      label="100 µM, repeat", zorder=3)
-            residual_label = "inner-filter model"
+            residual_label = "saturation fit (0.1-50 µM)"
         else:
             params = saturation_fits[(dye, 100)]
             curve = lambda x: saturation(x, *params)
