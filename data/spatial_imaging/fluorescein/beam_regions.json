@@ -1,0 +1,82 @@
+{
+  "FL1.jpeg": {
+    "x0": 990,
+    "x1": 2866,
+    "y0": 1730,
+    "y1": 1995,
+    "calibration_x0": 743,
+    "calibration_x1": 3113
+  },
+  "FL2.jpeg": {
+    "x0": 1045,
+    "x1": 2908,
+    "y0": 1750,
+    "y1": 2040,
+    "calibration_x0": 800,
+    "calibration_x1": 3153
+  },
+  "FL3.jpeg": {
+    "x0": 1046,
+    "x1": 2918,
+    "y0": 1740,
+    "y1": 2060,
+    "calibration_x0": 800,
+    "calibration_x1": 3164
+  },
+  "FL4.jpeg": {
+    "x0": 1078,
+    "x1": 2977,
+    "y0": 1740,
+    "y1": 2080,
+    "calibration_x0": 828,
+    "calibration_x1": 3227
+  },
+  "FL5.jpeg": {
+    "x0": 1088,
+    "x1": 2979,
+    "y0": 1760,
+    "y1": 2120,
+    "calibration_x0": 840,
+    "calibration_x1": 3227
+  },
+  "FL6.jpeg": {
+    "x0": 1104,
+    "x1": 2986,
+    "y0": 1760,
+    "y1": 2120,
+    "calibration_x0": 857,
+    "calibration_x1": 3233
+  },
+  "FL7.jpeg": {
+    "x0": 1081,
+    "x1": 2957,
+    "y0": 1750,
+    "y1": 2120,
+    "calibration_x0": 834,
+    "calibration_x1": 3204
+  },
+  "FL8.jpeg": {
+    "x0": 1075,
+    "x1": 2952,
+    "y0": 1760,
+    "y1": 2120,
+    "calibration_x0": 828,
+    "calibration_x1": 3199
+  },
+  "FL9.jpeg": {
+    "x0": 1048,
+    "x1": 2934,
+    "y0": 1745,
+    "y1": 2100,
+    "calibration_x0": 800,
+    "calibration_x1": 3182
+  },
+  "FL10.jpeg": {
+    "x0": 1025,
+    "x1": 2916,
+    "y0": 1760,
+    "y1": 2080,
+    "calibration_x0": 777,
+    "calibration_x1": 3164
+  }
+}

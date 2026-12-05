@@ -1,0 +1,25 @@
+Linear fits S = B + m c for c <= 5 uM (unweighted)
+  Fluorescein   m = 1.0041 +- 0.0448 a.u. nm/uM, R^2 = 0.992
+  Rhodamine 6G  m = 0.2673 +- 0.0172 a.u. nm/uM, R^2 = 0.984
+  Rhodamine B   m = 0.0436 +- 0.0031 a.u. nm/uM, R^2 = 0.980
+
+Saturation fits S = B + A (1 - exp(-k c)) (unweighted)
+  Fluorescein   0.1-50 uM: A = 19.931 +- 0.511, B = -0.408 +- 0.227, k = 0.0687 +- 0.0051 1/uM, RMSE = 0.345
+  Fluorescein   0.1-100 uM: A = 17.069 +- 1.387, B = -0.666 +- 0.952, k = 0.0956 +- 0.0250 1/uM, RMSE = 1.419
+  Rhodamine 6G  0.1-100 uM: A = 10.138 +- 0.328, B = -0.331 +- 0.160, k = 0.0456 +- 0.0044 1/uM, RMSE = 0.273
+  Rhodamine B   0.1-100 uM: A = 1.555 +- 0.017, B = -0.007 +- 0.006, k = 0.0297 +- 0.0009 1/uM, RMSE = 0.010
+
+Literature eps (ethanol) at 455 nm:
+  Fluorescein   eps = 14762 1/(M cm) -> largest k from excitation absorption alone (x1 = 0, x2 = 1.2 cm): 0.0408 1/uM
+  Rhodamine 6G  eps = 4138 1/(M cm) -> largest k from excitation absorption alone (x1 = 0, x2 = 1.2 cm): 0.0114 1/uM
+  Rhodamine B   eps = 878 1/(M cm) -> largest k from excitation absorption alone (x1 = 0, x2 = 1.2 cm): 0.0024 1/uM
+
+Fraction of emitted light not reabsorbed over 0.6 cm (secondary inner filter):
+  Fluorescein   25 uM: 0.69, 50 uM: 0.60, 100 uM: 0.52
+  Rhodamine 6G  25 uM: 0.73, 50 uM: 0.65, 100 uM: 0.57
+  Rhodamine B   25 uM: 0.90, 50 uM: 0.86, 100 uM: 0.83
+
+Fluorescein, primary inner-filter model (Eq. 6), eps = 14762 1/(M cm) (literature):
+  K = 1.234 +- 0.045 a.u. nm/uM, B = -0.270 +- 0.132 a.u. nm
+  x1 = 0.33 +- 0.04 cm, x2 = 1.16 +- 0.12 cm, RMSE = 0.195
+  maximum at 45 uM, predicted S(100 uM) = 13.19, measured 13.21, repeat 11.46

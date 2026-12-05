@@ -1,0 +1,7 @@
+Fluorescein: A = A0 + eps L c over 0.1-100 uM (unweighted)
+  A0 = 0.153 +- 0.017, eps = 14902 +- 395 1/(M cm), R^2 = 0.9944, RMSE = 0.041
+  literature eps averaged over the LED spectrum: 15772 1/(M cm)
+  spread of the ten repeated spectra: 0.007-0.017
+
+eps(lambda) from slopes up to 50 uM, measured / literature:
+  430 nm: 5214 / 3747, 435 nm: 6469 / 4901, 440 nm: 8336 / 6493, 445 nm: 10764 / 8097, 450 nm: 13853 / 10752, 455 nm: 16918 / 14762, 460 nm: 19526 / 20619, 465 nm: 22041 / 26382, 470 nm: 24775 / 30506, 475 nm: 29652 / 33474, 480 nm: 38672 / 39481
